@@ -1,0 +1,28 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "First post",
+      "content": "Hello world",
+      "image": null,
+      "createdAt": "2025-11-04T15:38:10.797Z",
+      "updatedAt": "2025-11-04T15:38:10.798Z"
+    },
+    {
+      "id": 2,
+      "title": "With Image",
+      "content": "This blog has an image",
+      "image": null,
+      "createdAt": "2025-11-04T15:39:58.200Z",
+      "updatedAt": "2025-11-04T15:39:58.200Z"
+    },
+    {
+      "id": 3,
+      "title": "Test Blog with Image",
+      "content": "This blog should have an image attached",
+      "image": "/uploads/image-1762270933101-757150907.txt",
+      "createdAt": "2025-11-04T15:42:13.103Z",
+      "updatedAt": "2025-11-04T15:42:13.103Z"
+    }
+  ]
+}
